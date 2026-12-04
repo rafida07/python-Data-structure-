@@ -1,4 +1,4 @@
-# Python.02# Python Assignment 2 – Data Structures
+# Python  – Data Structures
 
 ## Overview
 
